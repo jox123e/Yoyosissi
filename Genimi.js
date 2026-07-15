@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   try {
     // 3. Apuntar al endpoint oficial de Google Gemini 1.5 Flash
-    const targetUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${key}`;
+    const targetUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent?key=${key}`;
 
     // 4. Hacer el reenvío del payload JSON de Roblox hacia Google
     const response = await fetch(targetUrl, {
